@@ -31,6 +31,19 @@ Aplikasi web untuk pengelolaan data barang inventaris lab komputer sekolah.
 - Penghapusan data barang dengan konfirmasi
 - Validasi formulir dan notifikasi aksi
 
+## Tech Stack
+
+| Technology | Description |
+|---|---|
+| Figma | Tool untuk desain website. |
+| Laravel 13 | PHP framework untuk pengembangan website. |
+| MySQL | Database untuk menyimpan dan mengelola data. |
+| Blade | Template engine bawaan Laravel. |
+| Tailwind CSS v4 | CSS framework untuk styling website. |
+| Vite | Build tool untuk mengelola aset frontend. |
+| Dbingin | Tool untuk pengelolaan database. |
+| TablePlus | GUI tool untuk mengelola database. |
+
 ## Prasyarat
 
 - PHP 8.3+
@@ -57,7 +70,3 @@ Terminal 1: php artisan serve
 Terminal 2: npm run dev
 
 Akses: http://127.0.0.1:8000
-
-## Tech Stack
-
-Figma, Laravel 13, MySQL, Blade, Tailwind CSS v4, Vite, Dbingin, TablePlus
